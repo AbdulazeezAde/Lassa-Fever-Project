@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Env
+.env
+
+# Data — PDFs and trained models are not committed
+datasets/raw/
+datasets/models/
+datasets/processed/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
