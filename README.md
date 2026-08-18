@@ -5,7 +5,7 @@ Lassa Fever surveillance and forecasting for Nigeria. Data now flows through a s
 ## What Runs
 
 - FastAPI backend
-- Streamlit dashboard
+- React dashboard
 - CSV-based case data loading
 - Offline model training from CSV
 - Forecast and risk endpoints generated from the active dataset
@@ -56,7 +56,9 @@ uvicorn backend.main:app --reload
 Run the dashboard:
 
 ```bash
-streamlit run frontend/app.py
+cd frontend
+npm install
+npm run dev
 ```
 
 Services:
@@ -65,7 +67,7 @@ Services:
 | --- | --- |
 | Backend API | http://localhost:8000 |
 | API docs | http://localhost:8000/docs |
-| Frontend | http://localhost:8501 |
+| Frontend | http://localhost:5173 |
 
 ## Docker
 
@@ -76,7 +78,7 @@ docker compose up --build
 The Docker setup runs only two services:
 
 - `backend`
-- `frontend`
+- `frontend` React/Vite dashboard
 
 The CSV and model artifact directories are mounted into the backend container.
 
@@ -98,7 +100,7 @@ The CSV and model artifact directories are mounted into the backend container.
 
 ## Data Upload Workflow
 
-1. Open the Streamlit dashboard.
+1. Open the React dashboard.
 2. Go to **Upload Data**.
 3. Choose a CSV with the required columns.
 4. The page validates the file and previews the first rows.
